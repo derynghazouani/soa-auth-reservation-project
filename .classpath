@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="auth-service1/src/main/java"/>
+	<classpathentry kind="src" path="auth-service1/src/test/java"/>
+	<classpathentry kind="src" path="reservation/src/main/java"/>
+	<classpathentry kind="lib" path="auth-service1/target/auth-service1-0.0.1-SNAPSHOT.jar"/>
+	<classpathentry kind="lib" path="reservation/target/original-reservation-service-0.0.1-SNAPSHOT.jar"/>
+	<classpathentry kind="lib" path="reservation/target/reservation-service-0.0.1-SNAPSHOT.jar"/>
+	<classpathentry kind="lib" path="reservation/target/reservation-service-0.0.1-SNAPSHOT-shaded.jar"/>
+	<classpathentry kind="output" path="auth-service1/target/classes"/>
+</classpath>
